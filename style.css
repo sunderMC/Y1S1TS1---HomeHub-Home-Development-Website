@@ -1,22 +1,31 @@
-html::-webkit-scrollbar {
-    display: none;
-}
+
 
 body {
     background-color: burlywood;
+    color: black;
+    width:100%
+}
+
+header {
+    padding: 0;
+    margin: 0;
 }
 
 
 #logo-container {
     background-color: #481d1d;
-    height: 5%;
     width: 100%;
-    position: fixed;
+    padding: 0;
+    margin: 0;
+}
+
+#index-contents {
+    padding: 10px;
 }
 
 .navbar {
     background-color: #481d1d;
-    height: 5%;
+    height: 3%;
     width: 100%;
 }
 
@@ -25,4 +34,41 @@ body {
     text-decoration: none;
     padding: 10px;
     margin: 0 10px;
+}
+
+.summary-items {
+    float:inline-start
+}
+
+#summary-column {
+    border-radius: 10px;
+    background-color: rgb(234, 207, 137);
+    align-items: center;
+    margin:10px
+}
+
+#comment {
+    background-color: rgb(234, 207, 137);
+    margin: 5px;
+    float: inline-start;
+}
+
+#login-box {
+    background-color: rgb(202, 148, 76);
+    width: 20%;
+    margin-left: 40%;
+    margin-top: 10%;
+    height: auto;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.post-submission {
+    background-color: #481d1d;
+    margin-left: 5%;
+    margin-top: 2%;
+    border-radius: 10px;
+    width: 90%;
+    height:auto;
+    align-items: center;
 }

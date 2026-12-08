@@ -40,8 +40,6 @@ The following features have been selected for my MVP, alongside the reasons for 
 
 [F02.] Category-based browsing: Browse mock projects by at least three home-related categories.
 
-[F03.] Keyword search: Search mock content using functional JavaScript keyword matching.
-
 [F04.] Filtering and sorting: Filter and/or sort sample content using controls that alter results.
 
 [F05.] Detailed post/project page: Display a selected project with useful structured information.
@@ -106,38 +104,30 @@ Bookmarks Mock Data will include: Post Order ID, Post ID
 
 #### Always-on-top features
 
-Search bar -- [!]
+Page navigation -- [100%]
 
 Includes:
-[F03] [!] Keyword searching, user must be able to input a word and have the system search posts for matching content, displaying them to the user.
-[F04] [!] Filtering and sorting, user must be able to select from a tag to filter on the search bar, culling results that do not have that matching tag (built-in tags, no user tags)
+[F01] [100%] {PARTIAL} Home page button (2 of them, 1 text and 1 logo button) that sends the user to the home page of the website.
 
-Page navigation -- [!]
+[F05] [100%] {PARTIAL} Posts page button (Labled "Explore") that sends the user to the posts page.
 
-Includes:
-[F01] [!] {PARTIAL} Home page button (2 of them, 1 text and 1 logo button) that sends the user to the home page of the website.
+[F09] [100%] {PARTIAL} Login page button and Sign Up page button, sends the user to the login page and sign-up page respectivley.
 
-[F05] [!] {PARTIAL} Posts page button (Labled "Explore") that sends the user to the posts page.
+[F10] [100%] {PARTIAL} User Profile page button, sends the user to their profile page
 
-[F09] [!] {PARTIAL} Login page button and Sign Up page button, sends the user to the login page and sign-up page respectivley.
+[F13] [100%] {PARTIAL} About Us page button and Contact Us page button, sends the user to the About us page and Contact Us page respectivley.
 
-[F10] [!] {PARTIAL} User Profile page button, sends the user to their profile page
-
-[F13] [!] {PARTIAL} About Us page button and Contact Us page button, sends the user to the About us page and Contact Us page respectivley.
-
-[F17] [!] {PARTIAL} Q&A page button, sends the user to the Q&A page.
+[F17] [100%] {PARTIAL} Q&A page button, sends the user to the Q&A page.
 
 
 #### Home page
 
-Home page contents -- [!]
+Home page contents -- [95%]
 
 Includes:
-[F01] [!] {PART 1} Curated Selection of tips and posts that are readable from the home page.
+[F01] [100%] {PART 1} Featured post on the home page.
 
-[F01] [!] {PART 2} Quick links to other parts of the site in big buttons for ease-of-access (Posts, User Profile, Q&A,)
-
-[F01] [!] {PART 3} Intructionary message informing the user of this website and its functions, guiding the user on what each page is for.
+[F01] [90%] {PART 2} Intructionary message informing the user of this website and its functions, guiding the user on what each page is for.
 
 
 #### Posts page
@@ -201,3 +191,10 @@ Includes:
 
 ### Sources
 1. Bootstrap - Resources used to streamline desktop/mobile compatability
+
+2. HTML Academy - Resources used for the logical side and javascript implementation
+https://htmlacademy.org/courses/javascript-basics/conditions-creating-elements/create-counter
+
+3. Difference between `let` and `var` in JavaScript. (2022, October 21). Sentry. https://sentry.io/answers/difference-between-let-and-var-in-javascript/
+
+4. W3Schools. (2019). HTML form elements. W3schools.Com. https://www.w3schools.com/html/html_form_elements.asp
