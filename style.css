@@ -50,7 +50,6 @@ header {
 #comment {
     background-color: rgb(234, 207, 137);
     margin: 5px;
-    float: inline-start;
 }
 
 #login-box {
@@ -71,4 +70,17 @@ header {
     width: 90%;
     height:auto;
     align-items: center;
+}
+
+.container-of-posts {
+    margin-left: 25%;
+    width: 50%;
+    margin-top: 2%;
+    height: max-content;
+}
+
+#post-container {
+    background-color: rgb(202, 148, 76);
+    padding: 10px;
+    border-radius: 10px;
 }

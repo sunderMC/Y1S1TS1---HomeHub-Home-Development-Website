@@ -36,44 +36,39 @@ A README.md file containing the project overview, deliverables, selected MVP (Mi
 
 The following features have been selected for my MVP, alongside the reasons for using them:
 
-[F01.] Homepage with featured tips and projects: Show HomeHub purpose, featured content and useful entry points.
+[F01.] Homepage with featured tips and projects: Show HomeHub purpose, featured content and useful entry points. [DONE]
 
-[F02.] Category-based browsing: Browse mock projects by at least three home-related categories.
+[F05.] Detailed post/project page: Display a selected project with useful structured information. [DONE]
 
-[F04.] Filtering and sorting: Filter and/or sort sample content using controls that alter results.
+[F06.] Submit a tip, guide or recommendation: Validate a user-facing submission form and show a preview or on-page result. [DONE]
 
-[F05.] Detailed post/project page: Display a selected project with useful structured information.
+[F07.] Photographs and project galleries: Provide a gallery, thumbnails or image viewer with working controls. [DONE]
 
-[F06.] Submit a tip, guide or recommendation: Validate a user-facing submission form and show a preview or on-page result.
+[F08.] Responsive desktop/mobile navigation: Implement a functional small-screen menu and desktop navigation. [DONE]
 
-[F07.] Photographs and project galleries: Provide a gallery, thumbnails or image viewer with working controls.
+[F09.] Registration and login pages: Mock sign-up and login forms with appropriate client-side validation; no genuine authentication. [DONE]
 
-[F09.] Registration and login pages: Mock sign-up and login forms with appropriate client-side validation; no genuine authentication.
+[F10.] User profile page: Show a sample member profile and their contributed content. [DONE]
 
-[F10.] User profile page: Show a sample member profile and their contributed content.
+[F11.] Comments and discussion: Demonstrate adding/viewing sample comments in browser memory. [DONE]
 
-[F11.] Comments and discussion: Demonstrate adding/viewing sample comments in browser memory.
+[F12.] Ratings, likes or helpful votes: Provide functional simulated voting or ratings feedback. [DONE]
 
-[F12.] Ratings, likes or helpful votes: Provide functional simulated voting or ratings feedback.
+[F13.] About and Contact pages: Give HomeHub information and a functional, validated contact form. [DONE]
 
-[F13.] About and Contact pages: Give HomeHub information and a functional, validated contact form.
+[F15.] Cost and materials breakdown: Display structured material lists and project cost breakdowns. [DONE]
 
-[F15.] Cost and materials breakdown: Display structured material lists and project cost breakdowns.
-
-[F16.] Bookmark or save a project: Simulate saving/removing favourite projects in the browser.
-
-[F17.] Ask a question and receive answers: Demonstrate a question and answer interface with mock data.
-
-[F20.] Community moderation and reporting: Prototype a working report-content interaction; real moderation is deferred.
+[F20.] Community moderation and reporting: Prototype a working report-content interaction; real moderation is deferred. [DONE]
 
 On top of these features, this website must have accessability compatability. As well as a coheasive structure that does not confuse the user.
+This has been done via the use of labling, so that each button has a clear text counterpart that can be read by a narration software
 
 
 ### Technical, design, ethical and legal constraints
 
 All images sourced outside of own data must be referenced, this will be done at the bottom of this page with clear notation on where this content has been implemented, alongside the source of this data.
 
-Accessability is a first and must when considering wesbite navigation, so it must be responsive and operable using Form lables, Keyboard accessable controls and Meaningful HTML. Evidence of this will be posted in the "Accessability implementation" section.
+Accessability is a first and must when considering wesbite navigation, so it must be responsive and operable using Form lables, Keyboard accessable controls and Meaningful HTML.
 
 Any posts, including ones made with mock data, must have a clear disclaimer labling if the work presented is a normal household tip or work that can only be completed by a qualified professional. So any posts detailing gas works, electrical works, structural works, or any releveant professional-only work not listed here MUST be clearly defined as something that can only be completed by professionals. This will be adressed in the post creation, moderation and post viewing implementation.
 
@@ -81,25 +76,6 @@ Mock logins, likes, uploads, saved submissions, etc. Will be labled as non-secur
 
 
 ### Progress tracker
-
-
-#### Mock data sets
-
-Posts Mock Data + Comments Mock Data -- [!]
-
-Post mock data will contain the following: Post ID, Post Type (Tip, Suggestion, Project, Guide), User ID, Post title, Post Description, Post tags, Post Pictures, Post likes/bookmarks/shares, Post Comments/Comment likes/Comment ID/User ID, Materials used (optional for each post) 
-
-Profile Mock Data -- [!]
-
-Profile Mock Data will include the following: User ID, Username, "About me", Profile picture, User's own posts (ID), User's own questions/answers (ID)
-
-Q&A Mock Data -- [!]
-
-Q&A Mock Data will include: Q&A ID, Question User ID, Answer User ID, Q&A Question, Q&A Answer
-
-Bookmarks Mock Data -- [!]
-
-Bookmarks Mock Data will include: Post Order ID, Post ID 
 
 
 #### Always-on-top features
@@ -127,7 +103,7 @@ Home page contents -- [95%]
 Includes:
 [F01] [100%] {PART 1} Featured post on the home page.
 
-[F01] [90%] {PART 2} Intructionary message informing the user of this website and its functions, guiding the user on what each page is for.
+[F01] [100%] {PART 2} Intructionary message informing the user of this website and its functions, guiding the user on what each page is for.
 
 
 #### Posts page
@@ -135,62 +111,37 @@ Includes:
 Mock Posts -- [!]
 
 Includes:
-[F02] [!] Post type filter drop-down box that allows the user to select a post type to be the only type of post to show up (Project/Tip/Guide/All)
+[F05] [F07] [F11] [F12] [F15] [100%] Detailed set of posts that contain a mixture of the following: Structured relevant information (title, user that posted it, contents), post Comments, post cost and item breakdown, post image gallery, and finally post likes and bookmarks
 
-[F05] [F06] [F07] [F12] [F16] [!] {PART 1} Basic post overview container that fetches a post from an ID, including the following information associated with it: Post title, Post Creator (User), Post Thumbnail (If type is Project), Post likes (and button), Post bookmarks (and button)
+[F06] [100%] Post submission form allowing the user to post a tip/suggestion/reccomendation
 
-[F05] [F06] [F07] [F11] [F12] [F15] [F16] [!] {PART 2} Post that pops onto the screen and allows the user to read the full post upon clicking on the title, including the following information: Title, full image gallery, Materials used and cost breakdown (Project only), post description, Post likes/shares/bookmarks, Post comments, Post comment submission form.
-
-[F05] [F06] [F07] [F15] {PART 3} Post submission form, where the user selects what type of post they want to write (Project, Tip, Guide). Allowing the user to input a title, description, any pictures they want (first image is automatically the thumbnail) a checkbox to ask if they want to add a materials list, and once active, shows a submission field for material name, price and quanitity with a button to add additional entries. One final checkbox is at the bottom asking if the user is posting something that requires professional qualification to replicate anything outlined in this post.
-
-[F20] [!] Flag button in the top right of each post, detailed post and comment that opens up a form to report the post/comment for community violations. The user will be able to select from a drop-down box of infractions and provide a detailed description in a text submission.
+[F20] [100%] Report button on each post that opens up a form to report the post for community violations. The user will be able to select from a drop-down box of infractions to the report the content against.
 
 
 #### Sign-in page
 
 Includes:
-[F09] [!] 2 text fields, 1st asking for a username and 2nd asking for a password. A button at the bottom of the 2 labled "Sign in" submits the data and compares it to the mock data, if a set matches it lets the user login and sends them to the Profile page.
-
-[F09] Below the "Sign in button" is text saying "Dont have an account? Register for an account [here]" With "here" being a link to the registation page.
-
+[F09] [100%] 2 text fields, 1st asking for a username and 2nd asking for a password. A button at the bottom of the 2 labled "Sign in" submits the data and compares it to the mock user (username: mockUser, password: mockPassword), if a set matches it lets the user login and sends them to the Profile page.
 
 #### Register page
 
 Includes:
-[F09] [!] 3 text prompts asking the user to input a username, password and email associated with the account. With a Register button at the bottom that submits the data to the mock data file. Also compares the username to the other already registered accounts and denies the user if it finds a match (asks them to choose a new username)
-
-[F10] [!] Once the user signs up, they get to choose a profile picture and submit their bio to complete their profile, which then will be displayed in the profile page.
+[F09] [100%] 3 text prompts asking the user to input a username, password and confirm password. With a Register button at the bottom that checks the data so that it doesent conflict with the example user and ensures that the passwords match in both the "password" box and "confirm password" box. If successful, sends the user to the profile page.
 
 
 #### Profile page
 
 Includes:
-[F10] [!] A page with the users profile picture, with their username next to it. Below that is the bio that the user has submitted themselves describing their profile. To the right is a short list of the 3-most recent posts the user has made.
-
-[F16] [!] Below the users profile is a list of all the bookmarked posts the user has similar to the posts page in a list. When a page is un-bookmarked here it gets removed from the page.
-
-
-#### Q&A page
-
-Includes:
-[F17] [F20] [!] A question container with the askers username, and the question they are asking. Alongside an answer box below the question if the question has not been answered yet allowing other users to submit answers, submitting their user ID and answer to that specific post data. Also includes a report button in the top-right of each post allowing the user to select a dropdown of infractions with a description box to submit details on how that question/answer broke a rule.
-
-[F17] [!] A question submission form, where a user submits a question to display to the site alongside their user ID and username
+[F10] [100%] A page with the mock users profile picture, with their username next to it. Below that is the bio describing the user. To the right is a short list of the posts that the user has made.
 
 #### About us page
 
 Includes:
-[F13] [!] A few text paragraphs detailing a "history" of the site, alongside some stock images and copyright information. At the bottom a direct link to the "Contact Us" page should be included
-
-
-#### Contact Us page
-
-Includes:
-[F13] [!] A form to fill out with the users email, the reason of why they want to contact HomeHub (Technical difficulties, suggestions, general queries, other) And a text box to describe or provide information to homehub. Below that is a button to submit this information, which gets sent to an email adress managed by homehub (non-existant, example email will be provided)
+[F13] [100%] A few text paragraphs detailing a "history" of the site aswell as junk data in general, also providing a pop-up to submit a contact form to homehub with a message container and message type.
 
 
 ### Sources
-1. Bootstrap - Resources used to streamline desktop/mobile compatability
+1. Bootstrap - Resources used to streamline desktop/mobile compatability, aswell as several features that bootstrap provides to ensure page layout is consistant and readable
 
 2. HTML Academy - Resources used for the logical side and javascript implementation
 https://htmlacademy.org/courses/javascript-basics/conditions-creating-elements/create-counter
